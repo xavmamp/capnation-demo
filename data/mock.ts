@@ -51,6 +51,9 @@ export const titles: Title[] = [
   { id: 9001, type: "film", name: "Nosferatu", year: 1922 },
   { id: 9002, type: "film", name: "Metropolis", year: 1927 },
   { id: 9003, type: "film", name: "Night of the Living Dead", year: 1968 },
+  { id: 9004, type: "film", name: "The Shining", year: 1980 },
+  { id: 9005, type: "film", name: "Mad Max: Fury Road", year: 2015 },
+  { id: 9006, type: "film", name: "Parasite", year: 2019 },
 ];
 
 export const people: Person[] = [
@@ -64,6 +67,15 @@ export const people: Person[] = [
   { id: 1008, name: "Duane Jones" },
   { id: 1009, name: "Judith O'Dea" },
   { id: 1010, name: "Karl Hardman" },
+  { id: 1011, name: "Jack Nicholson" },
+  { id: 1012, name: "Shelley Duvall" },
+  { id: 1013, name: "Danny Lloyd" },
+  { id: 1014, name: "Tom Hardy" },
+  { id: 1015, name: "Charlize Theron" },
+  { id: 1016, name: "Nicholas Hoult" },
+  { id: 1017, name: "Song Kang-ho" },
+  { id: 1018, name: "Lee Sun-kyun" },
+  { id: 1019, name: "Cho Yeo-jeong" },
 ];
 
 export const characters: Character[] = [
@@ -77,6 +89,15 @@ export const characters: Character[] = [
   { id: 3008, name: "Ben", titleId: 9003, personId: 1008 },
   { id: 3009, name: "Barbra", titleId: 9003, personId: 1009 },
   { id: 3010, name: "Harry Cooper", titleId: 9003, personId: 1010 },
+  { id: 3011, name: "Jack Torrance", titleId: 9004, personId: 1011 },
+  { id: 3012, name: "Wendy Torrance", titleId: 9004, personId: 1012 },
+  { id: 3013, name: "Danny Torrance", titleId: 9004, personId: 1013 },
+  { id: 3014, name: "Max Rockatansky", titleId: 9005, personId: 1014 },
+  { id: 3015, name: "Furiosa", titleId: 9005, personId: 1015 },
+  { id: 3016, name: "Nux", titleId: 9005, personId: 1016 },
+  { id: 3017, name: "Ki-woo Kim", titleId: 9006, personId: 1017 },
+  { id: 3018, name: "Ki-taek Kim", titleId: 9006, personId: 1018 },
+  { id: 3019, name: "Yeon-kyo Park", titleId: 9006, personId: 1019 },
 ];
 
 export const users: User[] = [
@@ -99,6 +120,36 @@ export const users: User[] = [
 
 /** Posts are listed newest first, like the real feed. */
 export const posts: Post[] = [
+  {
+    id: 9,
+    handle: "nightshift",
+    caption: "Winter's isolation revealing what lurked beneath.",
+    image: "/frames/shining-torrance.jpg",
+    tags: ["film:9004", "person:1011", "character:3011"],
+    likes: 156,
+    createdAt: "2026-11-29T10:30:00Z",
+    rating: "mature",
+  },
+  {
+    id: 8,
+    handle: "reelmoth",
+    caption: "Refusing to give up, even in a wasteland.",
+    image: "/frames/madmax-furiosa.jpg",
+    tags: ["film:9005", "person:1015", "character:3015"],
+    likes: 203,
+    createdAt: "2026-11-29T05:15:00Z",
+    rating: "general",
+  },
+  {
+    id: 7,
+    handle: "grainyfan",
+    caption: "One line crosses everything. No going back.",
+    image: "/frames/parasite-kitchen.jpg",
+    tags: ["film:9006", "person:1017", "character:3017"],
+    likes: 178,
+    createdAt: "2026-11-28T22:45:00Z",
+    rating: "mature",
+  },
   {
     id: 6,
     handle: "grainyfan",
