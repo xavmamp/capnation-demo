@@ -2,7 +2,7 @@
 
 > A read-only, mock-data showcase of Capnation: a retro-styled social feed where every post is a frame from a film, a one-line caption, and tags that are checked against cast data.
 
-**Live demo:** <add link once deployed>
+**Live demo:** Coming soon
 
 This is a small public demo of the interface and one core interaction. It is **not** the full application: there is no backend, no accounts, no uploads, and no real data. Everything you see runs on hand-written mock data.
 
