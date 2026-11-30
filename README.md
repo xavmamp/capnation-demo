@@ -6,7 +6,7 @@
 
 This is a small public demo of the interface and its core interactions. It is **not** the full application: there is no backend, no accounts, no uploads, and no real film stills. Everything you see runs on hand-written mock data.
 
-![Capnation demo screenshot](./public/demo-screenshot.png)
+![Capnation demo screenshot](./public/demo-screenshot-2026.png)
 
 ## What the demo shows
 
