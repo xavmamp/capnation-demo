@@ -1,6 +1,6 @@
 import Link from "next/link";
 import FeedFilters from "@/components/FeedFilters";
-import PostCard from "@/components/PostCard";
+import FeedPosts from "@/components/FeedPosts";
 import TagInput from "@/components/TagInput";
 import { characters, people, posts, titles } from "@/data/mock";
 
@@ -56,17 +56,6 @@ export default async function Home({
   const current = Number.isSafeInteger(requestedPage)
     ? Math.min(Math.max(1, requestedPage), totalPages)
     : 1;
-  const visible = filtered.slice((current - 1) * PAGE_SIZE, current * PAGE_SIZE);
-
-  function pageHref(page: number): string {
-    const query = new URLSearchParams();
-    selectedTitles.forEach((value) => query.append("title", value));
-    selectedActors.forEach((value) => query.append("actor", value));
-    selectedCharacters.forEach((value) => query.append("character", value));
-    if (page > 1) query.set("page", String(page));
-    const serialized = query.toString();
-    return serialized ? `/?${serialized}` : "/";
-  }
 
   return (
     <div className="page">
@@ -93,28 +82,17 @@ export default async function Home({
 
       <main className="main">
         <TagInput />
-        {visible.length > 0 ? (
-          visible.map((post) => <PostCard key={post.id} post={post} />)
-        ) : (
-          <section className="module">
-            <div className="module-body muted">
-              No frames match those filters.
-            </div>
-          </section>
-        )}
-
-        <nav className="pager" aria-label="Feed pages">
-          {current > 1 ? (
-            <Link href={pageHref(current - 1)}>&larr; Newer posts</Link>
-          ) : (
-            <span />
-          )}
-          {current < totalPages ? (
-            <Link href={pageHref(current + 1)}>Older posts &rarr;</Link>
-          ) : (
-            <span />
-          )}
-        </nav>
+        <FeedPosts
+          key={JSON.stringify([
+            selectedTitles,
+            selectedActors,
+            selectedCharacters,
+            current,
+          ])}
+          posts={filtered}
+          initialPage={current}
+          pageSize={PAGE_SIZE}
+        />
       </main>
     </div>
   );

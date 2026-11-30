@@ -53,6 +53,10 @@ export const titles: Title[] = [
   { id: 9004, type: "film", name: "The Shining", year: 1980 },
   { id: 9005, type: "film", name: "Mad Max: Fury Road", year: 2015 },
   { id: 9006, type: "film", name: "Parasite", year: 2019 },
+  { id: 9007, type: "film", name: "Get Out", year: 2017 },
+  { id: 9008, type: "film", name: "Everything Everywhere All at Once", year: 2022 },
+  { id: 9009, type: "film", name: "Dune", year: 2021 },
+  { id: 9010, type: "film", name: "The Batman", year: 2022 },
 ];
 
 export const people: Person[] = [
@@ -75,6 +79,10 @@ export const people: Person[] = [
   { id: 1017, name: "Song Kang-ho" },
   { id: 1018, name: "Lee Sun-kyun" },
   { id: 1019, name: "Cho Yeo-jeong" },
+  { id: 1020, name: "Daniel Kaluuya" },
+  { id: 1021, name: "Michelle Yeoh" },
+  { id: 1022, name: "Timothée Chalamet" },
+  { id: 1023, name: "Robert Pattinson" },
 ];
 
 export const characters: Character[] = [
@@ -97,6 +105,10 @@ export const characters: Character[] = [
   { id: 3017, name: "Ki-woo Kim", titleId: 9006, personId: 1017 },
   { id: 3018, name: "Ki-taek Kim", titleId: 9006, personId: 1018 },
   { id: 3019, name: "Yeon-kyo Park", titleId: 9006, personId: 1019 },
+  { id: 3020, name: "Chris Washington", titleId: 9007, personId: 1020 },
+  { id: 3021, name: "Evelyn Wang", titleId: 9008, personId: 1021 },
+  { id: 3022, name: "Paul Atreides", titleId: 9009, personId: 1022 },
+  { id: 3023, name: "Bruce Wayne", titleId: 9010, personId: 1023 },
 ];
 
 export const users: User[] = [
@@ -161,8 +173,8 @@ export const posts: Post[] = [
   {
     id: 5,
     handle: "nightshift",
-    caption: "Ben, who just wanted a quiet weekend at the farmhouse.",
-    tags: ["film:9003", "person:1008", "character:3008"],
+    caption: "Chris realizing this weekend visit is not what it seemed.",
+    tags: ["film:9007", "person:1020", "character:3020"],
     likes: 87,
     createdAt: "2026-11-27T18:40:00Z",
     rating: "general",
@@ -179,8 +191,8 @@ export const posts: Post[] = [
   {
     id: 3,
     handle: "nightshift",
-    caption: "Software update available. Please do not turn me off.",
-    tags: ["film:9002", "person:1004", "character:3004"],
+    caption: "Evelyn trying to finish her taxes across the multiverse.",
+    tags: ["film:9008", "person:1021", "character:3021"],
     likes: 120,
     createdAt: "2026-11-25T22:05:00Z",
     rating: "general",
@@ -188,8 +200,8 @@ export const posts: Post[] = [
   {
     id: 2,
     handle: "reelmoth",
-    caption: "Hutter finding out the contract has no cancellation clause.",
-    tags: ["film:9001", "person:1002", "character:3002"],
+    caption: "Paul finding out the desert has a few surprises.",
+    tags: ["film:9009", "person:1022", "character:3022"],
     likes: 54,
     createdAt: "2026-11-24T19:30:00Z",
     rating: "general",
@@ -197,8 +209,8 @@ export const posts: Post[] = [
   {
     id: 1,
     handle: "grainyfan",
-    caption: "Me checking if the group chat is still going at 3 a.m.",
-    tags: ["film:9001", "person:1001", "character:3001"],
+    caption: "Bruce checking on Gotham after another long night.",
+    tags: ["film:9010", "person:1023", "character:3023"],
     likes: 212,
     createdAt: "2026-11-23T03:00:00Z",
     rating: "general",

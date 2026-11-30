@@ -10,7 +10,7 @@ This is a small public demo of the interface and its core interactions. It is **
 
 ## What the demo shows
 
-- **Retro social-network interface:** flat blue header, boxed modules, compact text, and a chronological feed with pagination.
+- **Retro social-network interface:** flat blue header, boxed modules, compact text, and a chronological feed with a button to show all older posts.
 - **Category-first tag input:** choose a title, actor, or character category, then search. Actor and character suggestions are limited to the selected title's cast.
 - **Feed filters:** narrow the feed by title, actor, and character. Categories combine with AND; multiple values in one category combine with OR.
 - **Post cards and profile page:** frame previews, captions, tags, likes, a post wall, and favorite titles.

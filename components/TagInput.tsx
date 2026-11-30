@@ -32,6 +32,8 @@ export default function TagInput() {
   const search = query.trim().toLocaleLowerCase();
 
   const suggestions = (() => {
+    if (category === "title" && !search) return [];
+
     let options: ResolvedTag[];
 
     if (category === "title") {
@@ -151,7 +153,7 @@ export default function TagInput() {
               </li>
             ))}
           </ul>
-        ) : (
+        ) : category === "title" && !search ? null : (
           <p className="tag-input-status" aria-live="polite">
             {category !== "title" && !selectedTitle
               ? "Choose a title to see its cast."
