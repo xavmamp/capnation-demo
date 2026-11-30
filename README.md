@@ -2,7 +2,7 @@
 
 > A read-only, mock-data showcase of Capnation: a retro-styled social feed with film-frame previews, one-line captions, and tags checked against cast data.
 
-**Live demo:** [Open the live demo](https://capnation-demo.vercel.app/)
+**Live demo:** <a href="https://capnation-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Open the live demo</a>
 
 This is a small public demo of the interface and its core interactions. It is **not** the full application: there is no backend, no accounts, no uploads, and no real film stills. Everything you see runs on hand-written mock data.
 
