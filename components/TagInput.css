@@ -1,0 +1,80 @@
+.tag-input-help,
+.tag-input-status {
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+
+.tag-input-label {
+  display: block;
+  margin: 8px 0 3px;
+  font-weight: bold;
+}
+
+.tag-input select,
+.tag-input input {
+  width: 100%;
+  min-height: 32px;
+  padding: 5px 7px;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+}
+
+.tag-input select:focus,
+.tag-input input:focus,
+.tag-suggestions button:focus-visible,
+.selected-tags button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 1px;
+}
+
+.tag-suggestions {
+  list-style: none;
+  margin: 5px 0 0;
+  padding: 0;
+  border: 1px solid var(--border);
+}
+
+.tag-suggestions button {
+  width: 100%;
+  padding: 6px 7px;
+  border: 0;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tag-suggestions li + li {
+  border-top: 1px solid var(--border);
+}
+
+.tag-suggestions button:hover {
+  background: var(--titlebar);
+}
+
+.selected-tags {
+  margin-top: 10px;
+}
+
+.selected-tags .post-tags {
+  margin: 5px 0 0;
+}
+
+.selected-tags .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.selected-tags button {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}

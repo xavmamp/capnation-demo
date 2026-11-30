@@ -2,8 +2,7 @@
  * Hand-written mock data for the Capnation demo.
  *
  * - All IDs are made up. Nothing here comes from TMDB or any other service.
- * - Titles are public-domain films. Verify each one before adding frames,
- *   and record every frame's source in the README's "Sample frames" table.
+ * - Posts use previews instead of film stills.
  * - Tag identity is (type, id), so a film and a person that happen to share
  *   a number can never collide.
  */
@@ -34,13 +33,13 @@ export interface User {
   handle: string;
   displayName: string;
   bio: string;
+  favorites: string[];
 }
 
 export interface Post {
   id: number;
   handle: string;
   caption: string; // free text, about 140 characters at most
-  image: string; // path under /public
   tags: string[]; // tag keys, see tagKey()
   likes: number;
   createdAt: string; // ISO date
@@ -105,16 +104,19 @@ export const users: User[] = [
     handle: "nightshift",
     displayName: "Night Shift",
     bio: "Collects frames that look like my Mondays.",
+    favorites: ["film:9004", "film:9001"],
   },
   {
     handle: "reelmoth",
     displayName: "Reel Moth",
     bio: "Silent films, loud captions.",
+    favorites: ["film:9002", "film:9005"],
   },
   {
     handle: "grainyfan",
     displayName: "Grainy Fan",
     bio: "If it's black and white, I'm in.",
+    favorites: ["film:9003", "film:9006"],
   },
 ];
 
@@ -124,7 +126,6 @@ export const posts: Post[] = [
     id: 9,
     handle: "nightshift",
     caption: "Winter's isolation revealing what lurked beneath.",
-    image: "/frames/shining-torrance.jpg",
     tags: ["film:9004", "person:1011", "character:3011"],
     likes: 156,
     createdAt: "2026-11-29T10:30:00Z",
@@ -134,7 +135,6 @@ export const posts: Post[] = [
     id: 8,
     handle: "reelmoth",
     caption: "Refusing to give up, even in a wasteland.",
-    image: "/frames/madmax-furiosa.jpg",
     tags: ["film:9005", "person:1015", "character:3015"],
     likes: 203,
     createdAt: "2026-11-29T05:15:00Z",
@@ -144,7 +144,6 @@ export const posts: Post[] = [
     id: 7,
     handle: "grainyfan",
     caption: "One line crosses everything. No going back.",
-    image: "/frames/parasite-kitchen.jpg",
     tags: ["film:9006", "person:1017", "character:3017"],
     likes: 178,
     createdAt: "2026-11-28T22:45:00Z",
@@ -154,7 +153,6 @@ export const posts: Post[] = [
     id: 6,
     handle: "grainyfan",
     caption: "Me being pulled into one more meeting that could have been an email.",
-    image: "/frames/notld-barbra.jpg",
     tags: ["film:9003", "person:1009", "character:3009"],
     likes: 41,
     createdAt: "2026-11-28T20:15:00Z",
@@ -164,7 +162,6 @@ export const posts: Post[] = [
     id: 5,
     handle: "nightshift",
     caption: "Ben, who just wanted a quiet weekend at the farmhouse.",
-    image: "/frames/notld-ben.jpg",
     tags: ["film:9003", "person:1008", "character:3008"],
     likes: 87,
     createdAt: "2026-11-27T18:40:00Z",
@@ -174,7 +171,6 @@ export const posts: Post[] = [
     id: 4,
     handle: "reelmoth",
     caption: "Monday morning, 8:59, and the clock hands are not on my side.",
-    image: "/frames/metropolis-freder.jpg",
     tags: ["film:9002", "person:1005", "character:3005"],
     likes: 63,
     createdAt: "2026-11-26T08:59:00Z",
@@ -184,7 +180,6 @@ export const posts: Post[] = [
     id: 3,
     handle: "nightshift",
     caption: "Software update available. Please do not turn me off.",
-    image: "/frames/metropolis-maria.jpg",
     tags: ["film:9002", "person:1004", "character:3004"],
     likes: 120,
     createdAt: "2026-11-25T22:05:00Z",
@@ -194,7 +189,6 @@ export const posts: Post[] = [
     id: 2,
     handle: "reelmoth",
     caption: "Hutter finding out the contract has no cancellation clause.",
-    image: "/frames/nosferatu-hutter.jpg",
     tags: ["film:9001", "person:1002", "character:3002"],
     likes: 54,
     createdAt: "2026-11-24T19:30:00Z",
@@ -204,7 +198,6 @@ export const posts: Post[] = [
     id: 1,
     handle: "grainyfan",
     caption: "Me checking if the group chat is still going at 3 a.m.",
-    image: "/frames/nosferatu-stairs.jpg",
     tags: ["film:9001", "person:1001", "character:3001"],
     likes: 212,
     createdAt: "2026-11-23T03:00:00Z",

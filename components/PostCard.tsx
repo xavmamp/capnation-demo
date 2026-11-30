@@ -14,6 +14,7 @@ export default function PostCard({ post }: { post: Post }) {
   const tags = post.tags
     .map(resolveTag)
     .filter((t): t is ResolvedTag => t !== undefined);
+  const title = tags.find((tag) => tag.type === "film" || tag.type === "tv");
 
   return (
     <article className="module post">
@@ -21,8 +22,14 @@ export default function PostCard({ post }: { post: Post }) {
         @{post.handle} &middot; {formatDate(post.createdAt)}
       </div>
       <div className="module-body">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img className="post-frame" src={post.image} alt={post.caption} />
+        <div
+          className="post-frame"
+          role="img"
+          aria-label={`Frame preview for ${title?.name ?? "untitled post"}`}
+        >
+          <span>FRAME PREVIEW</span>
+          <strong>{title?.name ?? "Untitled post"}</strong>
+        </div>
         <p className="post-caption">{post.caption}</p>
         <ul className="post-tags">
           {tags.map((tag) => (
